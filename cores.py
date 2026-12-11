@@ -1,3 +1,13 @@
+
+def inicio():
+    print()
+    print('=' * 15, f'{VERMELHO}COMEÇANDO{LIMPA}', '=' * 16)
+    print()
+
+def fim():
+    print('\n', '=' * 15, f'{VERMELHO} FIM {LIMPA}', '=' * 20)
+
+
 VERMELHO = '\033[31m'
 VERDE = '\033[32m'
 AMARELO = '\033[33m'
