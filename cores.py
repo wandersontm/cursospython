@@ -1,10 +1,10 @@
 
-def inicio():
+def mensagem_inicial():
     print()
     print('=' * 15, f'{VERMELHO}COMEÇANDO{LIMPA}', '=' * 16)
     print()
 
-def fim():
+def mensagem_fim():
     print('\n', '=' * 15, f'{VERMELHO} FIM {LIMPA}', '=' * 20)
 
 

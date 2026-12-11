@@ -1,6 +1,6 @@
 from cores import *
 
-inicio()
+mensagem_inicial()
 
 
 # def soma(a, b):
@@ -25,7 +25,7 @@ inicio()
 
 # def contador(*num):
 #     tam = len(num)
-#     print(f'Recebi os valores {num} e são ao todo {tam} números')
+#     print(f'Recebi os valores {num} e são ao todos {tam} números')
 #
 # contador(2, 1, 7)
 # contador(8, 0)
@@ -67,4 +67,7 @@ inicio()
 # mensagem com tamanho adaptável.
 
 
-fim()
+
+
+
+mensagem_fim()
