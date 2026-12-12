@@ -101,7 +101,7 @@ mensagem_inicial()
 #     if passo == 0:
 #         passo = 1
 #     if passo < 0:
-#         passo = passo * -1
+#         passo = passo * −1
 #
 #     print(f'~=' * 20)
 #     print(f' {BRANCO_UNDERLINE}Contagem{LIMPA} de {AZUL}{inicio}{LIMPA} até {AZUL}{fim}{LIMPA} de {passo} em {passo}')
@@ -122,7 +122,7 @@ mensagem_inicial()
 #
 #
 # print(f'~=' * 20)
-# print('Agora é sua vez:')
+# print('Agora é sua vez: ')
 # ini = int(input('Inicio: '))
 # fi = int(input('Fim: '))
 # pas = int(input('Passo: '))
@@ -173,10 +173,11 @@ mensagem_inicial()
 # sorteados pela função anterior.
 
 from random import randint
-lista = list()
+numeros = list()
+segunda = list()
 from time import sleep
 
-def sorteia():
+def sorteia(lista):
     print(f'Sorteando 5 valores da lista: ', end='')
     for c in range(0, 5):
         lista.append(randint(1, 10))
@@ -185,7 +186,7 @@ def sorteia():
 
     print('.')
 
-def somapar():
+def somapar(lista):
     sompar = 0
     print(f'Somando os valores pares da lista (', end='')
     for c in lista:
@@ -197,9 +198,11 @@ def somapar():
     print(f' ), temos {sompar}.')
 
 
-sorteia()
-somapar()
+sorteia(numeros)
+somapar(numeros)
 
+sorteia(segunda)
+somapar(segunda)
 
 
 mensagem_fim()
