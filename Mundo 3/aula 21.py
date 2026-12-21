@@ -61,25 +61,25 @@ mensagem_inicial()
 # e o outro chamado show, que será um valor logico(opcional) indicando se será mostrado ou não na tela o processo de
 # cálculo do fatorial.
 
-def fatorial(n= 1,show=False):
-    """
-    Calcula o Fatorial de um número
-    :param n: O número a ser calculado
-    :param show: (Opcional) Mostra ou não a conta
-    :return: O valor do Fatorial de um número n.
-    """
-    f = 1
-    for c in range(n, 0, -1):
-        f *= c
-        if show:
-            if c > 1:
-                print(f'{c} x', end=' ')
-            else:
-                print(f'{c} =', end=' ')
-    return f
-
-
-print(fatorial(5, True))
+# def fatorial(n= 1,show=False):
+#     """
+#     Calcula o Fatorial de um número
+#     :param n: O número a ser calculado
+#     :param show: (Opcional) Mostra ou não a conta
+#     :return: O valor do Fatorial de um número n.
+#     """
+#     f = 1
+#     for c in range(n, 0, -1):
+#         f *= c
+#         if show:
+#             if c > 1:
+#                 print(f'{c} x', end=' ')
+#             else:
+#                 print(f'{c} =', end=' ')
+#     return f
+#
+#
+# print(fatorial(5, True))
 
 
 
@@ -88,11 +88,57 @@ print(fatorial(5, True))
 # e quantos gols ele marcou.
 # O programa deverá ser capaz de mostrar a ficha do jogador, mesmo que algum dado não tenha sido informado corretamente.
 
+# def ficha(jogador = '<desconhecido>',gol = 0):
+#     try:
+#         gol == int(gol)
+#     except ValueError:
+#         gol = 0
+#
+#     print(f'O jogador {jogador} fez {gol} gols no campeonato.')
+#
+# nome = input('Qual o nome do jogador? ')
+# gols = input('Quantos gols fez o jogador? ')
+# if nome.strip() =='':
+#     ficha(gol=gols)
+# else:
+#     ficha(nome,gols)
+
 
 
 # desafio 104
 # crie um programa que tenha a função leiaInt(), que vai funcionar de forma semelhante à função input() do Python,
 # só que fazendo a validação para aceitar apenas um valor numérico. Ex: n= leiaInt('Digite um n')
+
+# def leiaint():
+#     msg = input('Digite um número: ')
+#     try:
+#         msg == int(msg)
+#     except (ValueError, TypeError):
+#         msg = input('Digite um número inteiro: ')
+#     print(f'O número é {msg}')
+#
+#
+#     return msg
+#
+# leiaint()
+
+def leint(msg):
+    ok = False
+    valor = 0
+    while True:
+        n = str(input(msg))
+        if n.isnumeric():
+            valor = int(n)
+            ok = True
+        else:
+            print(f'{VERMELHO}ERRO!{LIMPA} Digite um número inteiro válido!')
+        if ok:
+            break
+    return valor
+
+
+n = leint('Digite um número: ')
+print(f'O valor digitado foi {n}')
 
 
 
@@ -115,9 +161,13 @@ print(fatorial(5, True))
 
 
 
+
+
+
 # desafio 106
-# faça um mini sistema que utilize o interactive help do python. o usuario vai digitar o comando e o manual vai aparecer.
-# quando o usuário digitar a palavra "FIM", o programa se encerrará. OBS: use cores.
+# faça um mini sistema que utilize o interactive help do python. O usuário vai digitar o comando e o manual vai aparecer.
+# Quando o usuário digitar a palavra "FIM", o programa se encerrará. OBS: use cores.
+
 
 
 mensagem_fim()
